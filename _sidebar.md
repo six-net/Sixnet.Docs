@@ -2,6 +2,7 @@
 * [快速开始](quick-start.md)
 * [配置选项](configure-options.md)
 * [约定配置](conventions.md)
+* [示例应用](samples.md)
 * [数据操作](data/data-introduction.md)
 ** [数据库配置](data/database-config.md)
 ** [实体类配置](data/entity.md)
