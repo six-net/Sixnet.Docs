@@ -92,7 +92,7 @@ Sixnet 的配置分两层：
 
 ### 2.3 选项读取方式
 
-框架通过 `SixnetContainer.GetOptions<T>()` 读取子配置类，配合 `SetOptionsStyle<T>(SixnetOptionsStyle)` 可控制读取方式：
+框架通过 `SixnetApp.GetOptions<T>()` 读取子配置类，配合 `SetOptionsStyle<T>(SixnetOptionsStyle)` 可控制读取方式：
 
 | 样式 | 枚举 | 说明 |
 |------|------|------|
@@ -428,7 +428,7 @@ options.ConfigureJson(jsonOptions =>
 });
 
 // 转换为 System.Text.Json 的配置
-var serializerOptions = SixnetContainer.GetOptions<SixnetJsonSerializationOptions>()
+var serializerOptions = SixnetApp.GetOptions<SixnetJsonSerializationOptions>()
     .ConvertToJsonSerializerOptions();
 ```
 
