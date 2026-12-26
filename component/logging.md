@@ -99,7 +99,7 @@ options.ConfigureService(svc =>
     svc.AddLogging(logBuilder =>
     {
         var serilog = new LoggerConfiguration()
-            .ReadFrom.Configuration(SixnetContainer.GetInstance<IConfiguration>())
+            .ReadFrom.Configuration(SixnetApp.GetInstance<IConfiguration>())
             .CreateLogger();
         logBuilder.AddSerilog(serilog);
     });
