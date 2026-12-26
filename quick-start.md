@@ -83,7 +83,7 @@ SixnetWeb.Run(args, appOptions =>
         svc.AddLogging(logBuilder =>
         {
             var serilog = new LoggerConfiguration()
-                .ReadFrom.Configuration(SixnetContainer.GetInstance<IConfiguration>())
+                .ReadFrom.Configuration(SixnetApp.GetInstance<IConfiguration>())
                 .CreateLogger();
             logBuilder.AddSerilog(serilog);
         });
@@ -241,6 +241,6 @@ await SixnetApp.RunAsync(args =>
 
 | 操作 | 说明 |
 |------|------|
-| `SixnetContainer.GetInstance` | 获取注册的依赖服务实例 |
-| `SixnetContainer.GetRepository` | 获取默认仓储对象实例 |
-| `SixnetContainer.GetOptions` | 获取选项配置 |
+| `SixnetApp.GetInstance` | 获取注册的依赖服务实例 |
+| `SixnetApp.GetRepository` | 获取默认仓储对象实例 |
+| `SixnetApp.GetOptions` | 获取选项配置 |
