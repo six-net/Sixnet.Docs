@@ -11,7 +11,7 @@ using Sixnet.DependencyInjection;
 using Sixnet.Development.Repository;
 
 // 方式一：直接获取
-var repository = SixnetContainer.GetRepository<User>();
+var repository = SixnetApp.GetRepository<User>();
 
 // 方式二：构造函数注入
 public class UserService
